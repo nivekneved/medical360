@@ -12,9 +12,27 @@
  * 8. MedicalWebPage (E-E-A-T & Geographic Scope)
  */
 
-import { SITE_URL, CONTACT_EMAIL, SITE_NAME, LEGAL_NAME, PHONE_DISPLAY, SITE_ADDRESS, SITE_METRICS, PARENT_NGO_NAME } from '../config/site';
+import { SITE_URL, CONTACT_EMAIL, SITE_NAME, LEGAL_NAME, PHONE_DISPLAY, SITE_ADDRESS, SITE_METRICS, PARENT_NGO_NAME, DEVELOPER_NAME, DEVELOPER_EMAIL, DEVELOPER_PHONE_DISPLAY, DEVELOPER_WHATSAPP_URL } from '../config/site';
 
 export const BASE_URL = SITE_URL;
+
+export function getCreatorSchema() {
+  return {
+    '@type': 'Person',
+    '@id': `${BASE_URL}/#creator`,
+    name: DEVELOPER_NAME,
+    jobTitle: 'Creator, Principal Architect & Lead Developer',
+    description: `Creator, architect, and lead developer of the ${SITE_NAME} digital healthcare platform (${BASE_URL}).`,
+    url: DEVELOPER_WHATSAPP_URL,
+    email: DEVELOPER_EMAIL,
+    telephone: DEVELOPER_PHONE_DISPLAY,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: SITE_ADDRESS.locality,
+      addressCountry: SITE_ADDRESS.countryCode,
+    },
+  };
+}
 
 /**
  * 1. Global MedicalOrganization Schema (AI-Grounding & Voice Search Enabled)
@@ -31,6 +49,7 @@ export function getMedicalOrganizationSchema() {
     description: `${SITE_NAME} is a healthcare social enterprise owned by the NGO ${PARENT_NGO_NAME} in Mauritius. Facilitates transparent, ethical access to 14 premier JCI & NABH accredited hospitals in India for specialized surgeries, second opinions, and cancer treatments.`,
     telephone: PHONE_DISPLAY,
     email: CONTACT_EMAIL,
+    creator: getCreatorSchema(),
     isAccessibleForFree: true,
     speakable: {
       '@type': 'SpeakableSpecification',

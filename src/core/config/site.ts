@@ -35,9 +35,11 @@ export const PHONE_PREFIX_DEFAULT = '+230 ';
 export const WHATSAPP_NUMBER = '23059188275';
 export const WHATSAPP_DISPLAY = '+230 5918 8275';
 
-export const DEVELOPER_NAME = 'Deven';
+export const DEVELOPER_NAME = 'Deven Pawaray';
+export const DEVELOPER_EMAIL = 'devenpawaray@gmail.com';
+export const DEVELOPER_PHONE_DISPLAY = '+230 58 16 94 20';
 export const DEVELOPER_WHATSAPP_NUMBER = (import.meta.env.VITE_DEVELOPER_WHATSAPP as string | undefined) || '23058169420';
-export const DEVELOPER_WHATSAPP_URL = `https://wa.me/${DEVELOPER_WHATSAPP_NUMBER}?text=${encodeURIComponent('Hello Deven, I saw your work on Med360 and would like to connect.')}`;
+export const DEVELOPER_WHATSAPP_URL = `https://wa.me/${DEVELOPER_WHATSAPP_NUMBER}?text=${encodeURIComponent('Hello Deven Pawaray, I saw your work on Med360 and would like to connect.')}`;
 
 export const SITE_ADDRESS = {
   name: 'Med360',

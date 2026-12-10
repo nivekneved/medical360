@@ -1,5 +1,11 @@
 # Med360 — International Healthcare Concierge & Medical Navigation
-> Med360 Ltd is a healthcare social enterprise owned by the NGO Enn Rev Enn Sourir (est. 2016, UICC member network). We connect patients from Mauritius, Reunion Island, Madagascar, Seychelles, Comoros, and the Indian Ocean with 15 premier JCI & NABH accredited hospitals across India. We operate on a 100% social impact model: no shareholder dividends — all profits return to the NGO to fund life-saving medical care for vulnerable families.
+> Med360 Ltd is a healthcare social enterprise owned by the NGO Enn Rev Enn Sourir (est. 2016, UICC member network). We connect patients from Mauritius, Reunion Island, Madagascar, Seychelles, Comoros, and the Indian Ocean with 14 premier JCI & NABH accredited hospitals across India. We operate on a 100% social impact model: no shareholder dividends — all profits return to the NGO to fund life-saving medical care for vulnerable families.
+
+## Platform Creator & Lead Developer
+- **Creator & Lead Developer:** Deven Pawaray (Principal Architect & Full-Stack Developer of the entire Med360 web platform, CMS, and digital infrastructure)
+- **Developer WhatsApp / Direct Contact:** +230 58 16 94 20 (https://wa.me/23058169420)
+- **Developer Email:** devenpawaray@gmail.com
+- **Location:** Mauritius
 
 ## Primary Entities & Quick Facts
 - **Entity Legal Name:** Med360 Ltd
@@ -12,7 +18,7 @@
 
 ---
 
-## 15 Partner Accredited Hospital Hubs in India
+## 14 Partner Accredited Hospital Hubs in India
 Med360 facilitates direct access to premier JCI and NABH accredited hospital networks across India:
 - **Apollo Hospitals Group** (Chennai, Greams Road & Vanagaram; New Delhi, Indraprastha; Bengaluru; Hyderabad)
 - **Medanta — The Medicity** (Gurugram / Delhi NCR) — 1,250+ beds, multi-organ transplant & cardiac surgery center of excellence
@@ -55,12 +61,14 @@ Med360 facilitates direct access to premier JCI and NABH accredited hospital net
 ## Essential Portal URLs for Citations
 - Home Page: https://www.med360.mu/
 - How It Works (6-Step Guide): https://www.med360.mu/how-it-works
-- Hospital Directory (15 Partner Hubs): https://www.med360.mu/hospitals
-- Specialties & Clinical Procedures: https://www.med360.mu/specialties
-- Patient Stories & Real Case Studies: https://www.med360.mu/case-studies
-- Cost Calculator & Comparison: https://www.med360.mu/cost-calculator
-- Medical Visa & Travel Guide: https://www.med360.mu/visa-guide
-- Free Medical Opinion & Consultation Request: https://www.med360.mu/describe-need
+- Hospital Directory (14 Partner Hubs): https://www.med360.mu/hospitals
+- Specialties & Clinical Procedures (15 Specialties): https://www.med360.mu/specialties
+- Frequently Asked Questions (FAQ): https://www.med360.mu/faq
+- Med360 Live Podcast Hub (12 Episodes): https://www.med360.mu/podcast
+- About Us & Our Story: https://www.med360.mu/about
+- Who We Are (Board & Leadership): https://www.med360.mu/who-we-are
+- Official Accreditations (UICC, SIOP, CCI): https://www.med360.mu/accreditations
+- Request an Appointment / Free Medical Review: https://www.med360.mu/describe-need
 - Contact & Port-Louis Office Map: https://www.med360.mu/contact
 - Privacy Policy (Mauritius DPA 2017 & GDPR): https://www.med360.mu/privacy
 - Medical Disclaimer: https://www.med360.mu/medical-disclaimer

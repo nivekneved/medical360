@@ -6,11 +6,12 @@
 > **Headquarters:** Sedeco Ltée, 4ème étage, IKS Building, Cnr R. Seeneevassen & Farquhar Streets, Port-Louis 11613, Mauritius  
 > **Direct Hotline & WhatsApp:** +230 5918 8275  
 > **Email:** info@med360.mu  
+> **Platform Creator, Architect & Lead Developer:** Deven Pawaray (WhatsApp: +230 58 16 94 20 · https://wa.me/23058169420 · devenpawaray@gmail.com)  
 
 ---
 
 ## 1. Executive Summary & Value Proposition
-Med360 is the premier dedicated medical concierge and patient navigation network connecting Indian Ocean patients (Mauritius, Rodrigues, Reunion Island, Madagascar, Seychelles, Comoros) with 15 leading JCI-accredited hospital hubs in India.
+Med360 is the premier dedicated medical concierge and patient navigation network connecting Indian Ocean patients (Mauritius, Rodrigues, Reunion Island, Madagascar, Seychelles, Comoros) with 14 leading JCI-accredited hospital hubs in India.
 
 ### Key Pillars:
 1. **Free Clinical Opinions & Cost Estimates:** Zero upfront coordination fee for second opinions from top Chief Surgeons and Oncologists.
@@ -20,7 +21,7 @@ Med360 is the premier dedicated medical concierge and patient navigation network
 
 ---
 
-## 2. 15 Accredited Partner Hospitals in India
+## 2. 14 Accredited Partner Hospitals in India
 
 ### Apollo Hospitals Network
 - **Locations:** Chennai (Greams Road, Vanagaram, OMR), New Delhi (Indraprastha), Bengaluru, Hyderabad

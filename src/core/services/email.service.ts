@@ -1,6 +1,7 @@
 import type { InquiryFormData } from '../../hooks/useInquiry';
 import { supabase, isSupabaseConfigured } from '../supabase/client';
 import { escapeHtml } from './security.service';
+import { CONTACT_EMAIL } from '../config/site';
 
 export const DEFAULT_SENDER_EMAIL =
   import.meta.env.VITE_RESEND_FROM || 'Med360 Inquiries <onboarding@resend.dev>';
@@ -102,7 +103,7 @@ export const DEFAULT_TEMPLATE_CONFIG: EmailTemplateConfig = {
 };
 
 const TEMPLATE_STORAGE_KEY = 'med360_email_template_v1';
-export const DEFAULT_TEST_RECIPIENT = 'kevinadlib@gmail.com';
+export const DEFAULT_TEST_RECIPIENT = CONTACT_EMAIL;
 
 export function getEmailTemplateConfig(): EmailTemplateConfig {
   try {
