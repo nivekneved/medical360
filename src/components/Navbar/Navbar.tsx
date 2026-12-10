@@ -52,6 +52,20 @@ export function Navbar() {
 
   const isFr = i18n.language === 'fr';
   const isKr = i18n.language === 'kr';
+  const currentLang = isFr ? 'fr' : isKr ? 'kr' : 'en';
+
+  const handleLanguageChange = (langCode: 'en' | 'fr' | 'kr') => {
+    i18n.changeLanguage(langCode);
+    try {
+      localStorage.setItem('med360_lang', langCode);
+    } catch {}
+  };
+
+  const LANGUAGES: Array<{ code: 'en' | 'fr' | 'kr'; short: string; full: string }> = [
+    { code: 'en', short: 'EN', full: 'English' },
+    { code: 'fr', short: 'FR', full: 'Français' },
+    { code: 'kr', short: 'KR', full: 'Kreol' },
+  ];
 
   const ABOUT_SUBLINKS = [
     { to: '/about', label: isFr ? 'Notre Histoire' : isKr ? 'Nou Zistwar' : 'Our Story' },
@@ -143,6 +157,22 @@ export function Navbar() {
 
         {/* Action Controls */}
         <div className="navbar__actions">
+          {/* Compact Language Switcher (EN / FR / KR) */}
+          <div className="navbar__lang-switcher" role="group" aria-label="Language selector">
+            {LANGUAGES.map((langOpt) => (
+              <button
+                key={langOpt.code}
+                type="button"
+                onClick={() => handleLanguageChange(langOpt.code)}
+                className={`navbar__lang-btn ${currentLang === langOpt.code ? 'navbar__lang-btn--active' : ''}`}
+                aria-pressed={currentLang === langOpt.code}
+                title={langOpt.full}
+              >
+                {langOpt.short}
+              </button>
+            ))}
+          </div>
+
           {/* WhatsApp Direct Pill */}
           <a
             href={buildMed360WhatsAppUrl()}
@@ -224,6 +254,20 @@ export function Navbar() {
           </nav>
 
           <div className="navbar__mobile-actions">
+            <div className="navbar__mobile-lang" role="group" aria-label="Language selector">
+              {LANGUAGES.map((langOpt) => (
+                <button
+                  key={langOpt.code}
+                  type="button"
+                  onClick={() => handleLanguageChange(langOpt.code)}
+                  className={`navbar__mobile-lang-btn ${currentLang === langOpt.code ? 'navbar__mobile-lang-btn--active' : ''}`}
+                  aria-pressed={currentLang === langOpt.code}
+                >
+                  {langOpt.full}
+                </button>
+              ))}
+            </div>
+
             <a
               href={buildMed360WhatsAppUrl()}
               target="_blank"
