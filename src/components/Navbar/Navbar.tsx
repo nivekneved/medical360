@@ -86,6 +86,7 @@ export function Navbar() {
   const NAV_LINKS_AFTER = [
     { to: '/contact', label: isFr ? 'Contact' : isKr ? 'Kontak' : 'Contact' },
     { to: '/podcast', label: isFr ? 'Podcast' : isKr ? 'Podcast' : 'Podcast' },
+    { to: '/faq', label: 'FAQ' },
   ];
 
   return (
@@ -191,7 +192,7 @@ export function Navbar() {
             onClick={() => navigate('/describe-need?from=Header+Navigation+CTA&serviceName=Free+Doctor+Review')}
             id="navbar-cta-btn"
           >
-            <span>{isFr ? 'Avis Gratuit' : isKr ? 'Lavi Gratis' : 'Free Doctor Review'}</span>
+            <span>{isFr ? 'Avis Gratuit' : isKr ? 'Lavi Gratis' : 'Free Review'}</span>
             <ArrowRight size={14} />
           </button>
         </div>

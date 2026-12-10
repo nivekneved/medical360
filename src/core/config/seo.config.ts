@@ -43,6 +43,7 @@ export type SEOPageKey =
   | 'caseStudies'
   | 'contact'
   | 'podcast'
+  | 'faq'
   | 'describeNeed'
   | 'privacy'
   | 'terms'
@@ -91,6 +92,27 @@ export const SEO_PAGES: Record<SEOPageKey, LocalizedMeta> = {
       en: ['Med360 podcast', 'Mauritius health podcast', 'medical awareness Mauritius', 'specialist doctor talks', 'Enn Rev Enn Sourir'],
       fr: ['podcast médical Maurice', 'Med360 Live', 'sensibilisation santé Maurice', 'émissions spécialistes'],
       kr: ['Med360 podcast', 'emision lasante Moris', 'dokter spesialis'],
+    },
+  },
+
+  faq: {
+    title: {
+      en: 'Frequently Asked Questions (FAQ) — Overseas Care & Medical Travel | Med360',
+      fr: 'Foire Aux Questions (FAQ) — Soins à l\'Étranger & Coordination | Med360',
+      kr: 'Kestion Frekan (FAQ) — Swen Medikal a Letranze | Med360',
+    },
+    description: {
+      en: 'Clear, verified answers on how Med360 coordinates treatment across 14 partner hospitals in India, pre-travel video teleconsultations, medical visas, costs, confidentiality, and Enn Rev Enn Sourir.',
+      fr: 'Réponses claires et vérifiées sur l\'accompagnement Med360 vers 14 hôpitaux partenaires en Inde, les téléconsultations vidéo, les visas médicaux, les coûts, la confidentialité et Enn Rev Enn Sourir.',
+      kr: 'Repons kler lor kouma Med360 kordonn tretman dan 14 lopital partener dan L\'inde, telekonsiltasion video, viza medikal, pri, konfidansialite ek Enn Rev Enn Sourir.',
+    },
+    canonical: '/faq',
+    ogType: 'website',
+    image: '/assets/hero-banner.jpg',
+    keywords: {
+      en: ['Med360 FAQ', 'medical travel Mauritius FAQ', 'India hospital visa Mauritius', 'video teleconsultation India', 'Enn Rev Enn Sourir no dividends'],
+      fr: ['FAQ Med360', 'questions soins médicaux Inde Maurice', 'visa médical Inde Maurice', 'téléconsultation spécialiste Inde'],
+      kr: ['FAQ Med360', 'kestion swen medikal L\'inde', 'viza medikal Moris'],
     },
   },
 

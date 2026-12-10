@@ -42,6 +42,7 @@ const staticRoutes = [
   { path: '/describe-need',    priority: '0.85', freq: 'weekly'  },
   { path: '/contact',          priority: '0.75', freq: 'monthly' },
   { path: '/podcast',          priority: '0.8',  freq: 'weekly'  },
+  { path: '/faq',              priority: '0.85', freq: 'monthly' },
   { path: '/about',            priority: '0.8',  freq: 'monthly' },
   { path: '/who-we-are',       priority: '0.8',  freq: 'monthly' },
   { path: '/accreditations',   priority: '0.8',  freq: 'monthly' },

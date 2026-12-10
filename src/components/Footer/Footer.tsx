@@ -60,6 +60,7 @@ export function Footer() {
               <li><Link to="/specialties">{t('nav.specialties')}</Link></li>
               <li><Link to="/hospitals">{t('nav.hospitals')}</Link></li>
               <li><Link to="/how-it-works">How It Works</Link></li>
+              <li><Link to="/faq">FAQ</Link></li>
               <li><Link to="/about">{t('nav.about')}</Link></li>
               <li><Link to="/contact">{t('nav.contact')}</Link></li>
             </ul>

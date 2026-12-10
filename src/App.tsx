@@ -68,6 +68,7 @@ const ServicesPage        = lazyWithRetry(() => import('./features/services/Serv
 const CaseStudiesPage     = lazyWithRetry(() => import('./features/case-studies/CaseStudiesPage'), m => m.CaseStudiesPage);
 const ContactPage         = lazyWithRetry(() => import('./features/contact/ContactPage'), m => m.ContactPage);
 const PodcastPage         = lazyWithRetry(() => import('./features/podcast/PodcastPage'), m => m.PodcastPage);
+const FaqPage             = lazyWithRetry(() => import('./features/faq/FaqPage'), m => m.FaqPage);
 const CostCalculatorPage  = lazyWithRetry(() => import('./features/cost-calculator/CostCalculatorPage'), m => m.CostCalculatorPage);
 const VisaGuidePage       = lazyWithRetry(() => import('./features/visa-guide/VisaGuidePage'), m => m.VisaGuidePage);
 const PrivacyPolicyPage   = lazyWithRetry(() => import('./features/legal/PrivacyPolicyPage'), m => m.PrivacyPolicyPage);
@@ -257,6 +258,7 @@ export default function App() {
                       <Route path="/about"            element={<AboutPage />} />
                       <Route path="/who-we-are"       element={<BoardMembersPage />} />
                       <Route path="/accreditations"   element={<AccreditationsPage />} />
+                      <Route path="/faq"              element={<FaqPage />} />
                       <Route path="/board-members"    element={<Navigate to="/who-we-are" replace />} />
                       <Route path="/hospitals"        element={<HospitalsPage />} />
                       <Route path="/hospitals/:id"    element={<HospitalDetailPage />} />
