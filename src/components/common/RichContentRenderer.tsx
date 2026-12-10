@@ -1,5 +1,5 @@
 import React from 'react';
-import { sanitizeInput } from '../../core/services/security.service';
+import { sanitizeHtml } from '../../core/services/security.service';
 
 export interface RichContentRendererProps {
   content: string;
@@ -8,13 +8,12 @@ export interface RichContentRendererProps {
 }
 
 /**
- * Safely renders rich HTML or Markdown text with sanitization against XSS attacks.
+ * Safely renders rich HTML text with DOMPurify sanitization against XSS attacks.
  */
 export function RichContentRenderer({ content, className = '', style }: RichContentRendererProps) {
   if (!content) return null;
 
-  // Basic safe sanitization
-  const safeContent = sanitizeInput(content);
+  const safeContent = sanitizeHtml(content);
 
   return (
     <div

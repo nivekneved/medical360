@@ -82,8 +82,9 @@ export function RichTextEditor({
   // Synchronize visual editor when tab switches or value updates externally
   useEffect(() => {
     if (visualEditorRef.current && activeTab === 'visual') {
-      if (visualEditorRef.current.innerHTML !== value) {
-        visualEditorRef.current.innerHTML = value || '';
+      const safe = sanitizeHtml(value || '');
+      if (visualEditorRef.current.innerHTML !== safe) {
+        visualEditorRef.current.innerHTML = safe;
       }
     }
   }, [value, activeTab]);
@@ -168,8 +169,11 @@ export function RichTextEditor({
     }
 
     const range = selection.getRangeAt(0);
-    const selectedText = range.toString() || 'text';
-    const htmlSnippet = `${before}${selectedText}${after}`;
+    const selectedText = (range.toString() || 'text')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+    const htmlSnippet = sanitizeHtml(`${before}${selectedText}${after}`);
 
     const tempDiv = document.createElement('div');
     tempDiv.innerHTML = htmlSnippet;
@@ -187,7 +191,10 @@ export function RichTextEditor({
   const handleInsertLink = () => {
     const url = prompt('Enter web URL or path (e.g., https://... or /hospitals):', 'https://');
     if (url) {
-      executeCmd('createLink', url);
+      const trimmed = url.trim();
+      if (/^(https?:\/\/|\/|mailto:|tel:)/i.test(trimmed)) {
+        executeCmd('createLink', trimmed);
+      }
     }
   };
 

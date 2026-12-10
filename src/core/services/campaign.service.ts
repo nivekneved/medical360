@@ -123,7 +123,7 @@ const INITIAL_CAMPAIGNS: Campaign[] = [
       bannerTextColor: '#ffffff',
       headline: 'Special Focus: Complimentary Medical Second Opinions',
       introText: 'Dear {{name}},\n\nIf you or your loved ones are considering specialized medical treatment abroad, Med360 is offering complimentary dossier evaluations with senior department heads in Apollo Hospitals (India) and Bumrungrad International (Thailand).',
-      heroImageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
+      heroImageUrl: 'https://www.med360.mu/assets/hero-banner.jpg',
       bulletPoints: [
         'Direct case review by accredited specialist doctors',
         'Transparent procedure cost estimates within 48 hours',
@@ -159,7 +159,7 @@ const INITIAL_CAMPAIGNS: Campaign[] = [
       bannerTextColor: '#ffffff',
       headline: 'Robotic Precision & Faster Post-Operative Mobility',
       introText: 'Hello {{name}},\n\nRobotic-assisted surgery allows for millimeter-level precision, less tissue trauma, and up to 50% faster recovery times for orthopedic procedures. Learn what makes it the gold standard.',
-      heroImageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80',
+      heroImageUrl: 'https://www.med360.mu/assets/specialties/sp-orthopedics.jpg',
       bulletPoints: [
         'Sub-millimeter implant alignment accuracy',
         'Reduced post-operative pain and hospital stay duration',
@@ -193,7 +193,7 @@ const INITIAL_CAMPAIGNS: Campaign[] = [
       bannerTextColor: '#ffffff',
       headline: 'Fast-Track Medical Visas & Complete Travel Concierge',
       introText: 'Dear {{name}},\n\nTraveling for healthcare should be stress-free. Med360 provides end-to-end support including urgent embassy hospital invitation letters, attendant visa facilitation, and airport ambulances.',
-      heroImageUrl: 'https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=800&q=80',
+      heroImageUrl: 'https://www.med360.mu/assets/hero/hero-pillar-logistics.jpg',
       bulletPoints: [
         'Priority Medical Visa invitation letters issued within 24 hours',
         'Dedicated VIP airport pickup & bilingual patient coordinator',

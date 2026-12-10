@@ -14,7 +14,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'Our international network of oncology centres of excellence delivers precision cancer diagnostics, CyberKnife radiosurgery, immunotherapy, targeted medical therapy, proton beam therapy, and surgical oncology overseen by renowned multidisciplinary tumour boards.',
     description_fr: 'Notre réseau international de centres d\'excellence en oncologie propose des diagnostics de précision, la radiochirurgie CyberKnife, l\'immunothérapie, les thérapies ciblées et la chirurgie oncologique supervisée par des comités pluridisciplinaires.',
     description_kr: 'Nou rezo lopital ofer bann tretman kanser de pwent, kouma CyberKnife, immunoterapi, terapi sible, ek sirirzi presizion gid par bann meyer spesialis.',
-    imageUrl: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-oncology.jpg',
     featured: true,
     procedures: [
       { id: 'proc-onc-1', specialtyId: 'sp-oncology', name: 'Surgical Oncology & Tumour Resection', name_fr: 'Chirurgie Oncologique & Résection Tumorale', name_kr: 'Sirirzi Kanser & Reseksion Timer', description: 'Precision surgical removal of solid tumours with clear margins.', description_fr: 'Ablation chirurgicale précise des tumeurs solides avec marges saines.', description_kr: 'Operasion pou tir timer dan lekor avek gran presizion.', estimatedDurationDays: 14 },
@@ -56,7 +56,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'Equipped with intraoperative MRI, neuro-navigation, stereotactic frames, and deep brain stimulation (DBS) capabilities to treat tumours, aneurysms, movement disorders, and neuro-vascular pathologies.',
     description_fr: 'Équipé d\'IRM peropératoire, de neuronavigation et de stimulation cérébrale profonde (DBS) pour traiter tumeurs, anévrismes et pathologies neuro-vasculaires.',
     description_kr: 'Lekipman modern pou tret timer laservel, anebrism, Parkinson ek problem ner avek lasistans teknolosi de pwent.',
-    imageUrl: 'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-neurology.jpg',
     featured: true,
     procedures: [
       { id: 'proc-neuro-1', specialtyId: 'sp-neurology', name: 'Brain Tumour Microsurgery & Navigation', name_fr: 'Microchirurgie des Tumeurs Cérébrales', name_kr: 'Mikro-Sirirzi Timer Laservel', description: 'Image-guided navigation microsurgery for cranial neoplasms.', description_fr: 'Microchirurgie guidée par imagerie pour tumeurs intracrâniennes.', description_kr: 'Operasion laservel gide par kamera pou tir timer.', estimatedDurationDays: 14 },
@@ -96,7 +96,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'Comprehensive living-donor liver and kidney transplants, ABO-incompatible transplant protocols, paired kidney exchanges, and left ventricular assist device (LVAD) bridge therapies adhering to strict international legal and clinical frameworks.',
     description_fr: 'Transplantations hépatiques et rénales avec donneur vivant, greffes ABO-incompatibles et assistance ventriculaire LVAD dans le respect strict des protocoles légaux.',
     description_kr: 'Transplantasion lerin ek fwa avek bann lekip spesialiste rekonet pou zot gran to de reisit.',
-    imageUrl: 'https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-transplant.jpg',
     featured: true,
     procedures: [
       { id: 'proc-trans-1', specialtyId: 'sp-transplant', name: 'Living Donor Kidney Transplant', name_fr: 'Greffe de Rein Donneur Vivant', name_kr: 'Transplantasion Lerin Doner Vivan', description: 'Comprehensive surgical transplant, immunology profiling and donor care.', description_fr: 'Greffe rénale complète, bilan immunologique et suivi du donneur.', description_kr: 'Transplantasion lerin konple avek swivi iminolozik.', estimatedDurationDays: 21 },
@@ -154,7 +154,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'Post-mastectomy breast reconstruction, microsurgical tissue transfer, cleft lip/palate repair, rhinoplasty, body contouring, and reconstructive trauma care with natural aesthetic outcomes.',
     description_fr: 'Reconstruction mammaire post-mastectomie, transfert tissulaire microchirurgical, rhinoplastie et remodelage corporel.',
     description_kr: 'Rekonstriksion apre maladi, sirirzi kouma rhinoplastie ek remodelaz lekor.',
-    imageUrl: 'https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-cosmetic.jpg',
     featured: true,
     procedures: [
       { id: 'proc-cosm-1', specialtyId: 'sp-cosmetic', name: 'Post-Cancer Breast Reconstruction', name_fr: 'Reconstruction Mammaire Post-Cancer', name_kr: 'Rekonstriksion Pwatrin Apre Kanser', description: 'Autologous flap or implant-based anatomical breast reconstruction.', description_fr: 'Reconstruction par lambeau autologue ou implants après mastectomie.', description_kr: 'Rekonstriksion pwatrin pou restore fason natirel.', estimatedDurationDays: 7 },
@@ -173,7 +173,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'Advanced IVF with ICSI, pre-implantation genetic testing (PGT-A/M), egg freezing, hysteroscopy, and treatment of male and female infertility in accredited embryology laboratories.',
     description_fr: 'FIV avec ICSI, dépistage génétique préimplantatoire (DPI), congélation d\'ovocytes et traitement global de l\'infertilité.',
     description_kr: 'Teknolosi FIV modern, tes zenetik ek akonpanyeman personalize pou fer zanfan.',
-    imageUrl: 'https://images.unsplash.com/photo-1583912267670-6575ad472688?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-fertility.jpg',
     featured: true,
     procedures: [
       { id: 'proc-fert-1', specialtyId: 'sp-fertility', name: 'IVF Cycle with ICSI & Blastocyst Culture', name_fr: 'Cycle de FIV avec ICSI & Culture Blastocyste', name_kr: 'Sik FIV avek ICSI', description: 'Full ovarian stimulation, ultrasound monitoring, ICSI, and embryo transfer.', description_fr: 'Cycle complet de FIV avec injection intracytoplasmique et transfert d\'embryon.', description_kr: 'Program FIV konple avek sipor labo embrion de pwent.', estimatedDurationDays: 18 },
@@ -230,7 +230,7 @@ export const specialtiesSeed: Specialty[] = [
     description: 'All-on-4 / All-on-6 full arch dental implants, orthognathic jaw correction surgery, temporomandibular joint (TMJ) arthroscopy, and cosmetic smile makeovers.',
     description_fr: 'Implants dentaires All-on-4 / All-on-6, chirurgie orthognathique des mâchoires et réhabilitation du sourire.',
     description_kr: 'Inplan lezan All-on-4, koreksion maswar ek swen dantan modern.',
-    imageUrl: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80',
+    imageUrl: '/assets/specialties/sp-dental.jpg',
     featured: true,
     procedures: [
       { id: 'proc-dent-1', specialtyId: 'sp-dental', name: 'All-on-4 / All-on-6 Full Arch Implants', name_fr: 'Implants Dentaires All-on-4 / All-on-6 Arcade Complète', name_kr: 'Inplan Lezan All-on-4 / All-on-6', description: 'Fixed full-arch rehabilitation with premium titanium implants.', description_fr: 'Réhabilitation fixe de l\'arcade avec implants titane haut de gamme.', description_kr: 'Ranplasman tou bann lezan avek bann inplan fix.', estimatedDurationDays: 6 },

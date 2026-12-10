@@ -235,7 +235,7 @@ export function PodcastPage() {
                     aria-label={`Play ${episode.episodeLabel}: ${episode.title}`}
                   >
                     <img
-                      src={`https://i.ytimg.com/vi/${episode.videoId}/hqdefault.jpg`}
+                      src={`/assets/podcast/${episode.videoId}.jpg`}
                       alt={episode.title}
                       loading="lazy"
                       className="podcast-card__thumb"

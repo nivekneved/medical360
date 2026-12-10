@@ -11,20 +11,18 @@ interface ImageFieldProps {
 }
 
 const PRESET_GALLERY = [
-  { label: 'Hospital Building (Modern)', url: 'https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?w=800&q=80' },
-  { label: 'Medical Center / Clinic', url: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80' },
-  { label: 'Modern Operating Theatre', url: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80' },
-  { label: 'Male Chief Surgeon', url: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&q=80' },
-  { label: 'Senior Male Doctor', url: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=800&q=80' },
-  { label: 'Senior Female Doctor', url: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&q=80' },
-  { label: 'Female Oncologist', url: 'https://images.unsplash.com/photo-1594824813589-3253b27cf17b?w=800&q=80' },
-  { label: 'Heart & Cardiology Care', url: 'https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=800&q=80' },
-  { label: 'Cancer & Oncology Care', url: 'https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80' },
-  { label: 'Orthopedics & Joint Care', url: 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&q=80' },
-  { label: 'Neurosurgery & Spine', url: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=800&q=80' },
-  { label: 'IVF & Fertility Care', url: 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=800&q=80' },
-  { label: 'Patient Story (Recovery)', url: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80' },
-  { label: 'Patient Story (Senior Male)', url: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80' },
+  { label: 'Hospital Building (Apollo)', url: '/assets/hospitals/hosp-apollo__1.jpg' },
+  { label: 'Hospital Building (Medanta)', url: '/assets/hospitals/hosp-medanta__1.webp' },
+  { label: 'Hospital Building (Max Saket)', url: '/assets/hospitals/hosp-max-saket__1.jpg' },
+  { label: 'Heart & Cardiology Care', url: '/assets/specialties/sp-cardiology.jpg' },
+  { label: 'Cancer & Oncology Care', url: '/assets/specialties/sp-oncology.jpg' },
+  { label: 'Orthopaedics & Joint Care', url: '/assets/specialties/sp-orthopedics.jpg' },
+  { label: 'Neurosurgery & Spine', url: '/assets/specialties/sp-neurology.jpg' },
+  { label: 'IVF & Fertility Care', url: '/assets/specialties/sp-fertility.jpg' },
+  { label: 'Organ Transplantation', url: '/assets/specialties/sp-transplant.jpg' },
+  { label: 'Patient Navigation Support', url: '/assets/consultation-support.jpg' },
+  { label: 'Ethics & Clinical Care', url: '/assets/hero/hero-pillar-ethics.jpg' },
+  { label: 'Travel & Care Logistics', url: '/assets/hero/hero-pillar-logistics.jpg' },
 ];
 
 export function ImageField({ label, value, onChange, required, helpText }: ImageFieldProps) {

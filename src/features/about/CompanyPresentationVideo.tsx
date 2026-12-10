@@ -8,7 +8,7 @@ const EMBED_URL = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?autoplay=1
 
 export function CompanyPresentationVideo() {
   const [playing, setPlaying] = useState(false);
-  const [thumbSrc, setThumbSrc] = useState(`https://img.youtube.com/vi/${VIDEO_ID}/maxresdefault.jpg`);
+  const [thumbSrc, setThumbSrc] = useState(`/assets/podcast/${VIDEO_ID}.jpg`);
   const { l10n } = useL10n();
 
   return (

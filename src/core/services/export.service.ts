@@ -3,6 +3,15 @@
  * Provides PDF export, print preview formatting, and CSV downloading.
  */
 
+function escapeHtml(raw: unknown): string {
+  return String(raw ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 export interface ExportColumn {
   header: string;
   key: string;
@@ -18,17 +27,19 @@ export function printOrExportPdf(
   data: any[],
   subtitle?: string
 ) {
-  const printWindow = window.open('', '_blank');
+  const printWindow = window.open('', '_blank', 'noopener,noreferrer');
   if (!printWindow) {
     alert('Please allow popups to print or export PDF.');
     return;
   }
 
-  const generatedDate = new Date().toLocaleString();
+  const generatedDate = escapeHtml(new Date().toLocaleString());
   const rowCount = data.length;
+  const safeTitle = escapeHtml(reportTitle);
+  const safeSubtitle = subtitle ? escapeHtml(subtitle) : '';
 
   const tableHeaders = columns
-    .map((col) => `<th style="padding: 10px 12px; text-align: left; background: #065f46; color: #ffffff; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #047857;">${col.header}</th>`)
+    .map((col) => `<th style="padding: 10px 12px; text-align: left; background: #065f46; color: #ffffff; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #047857;">${escapeHtml(col.header)}</th>`)
     .join('');
 
   const tableRows = data
@@ -44,7 +55,7 @@ export function printOrExportPdf(
           } else if (typeof val === 'object') {
             val = JSON.stringify(val);
           }
-          return `<td style="padding: 9px 12px; font-size: 12px; color: #1e293b; border-bottom: 1px solid #e2e8f0;">${val}</td>`;
+          return `<td style="padding: 9px 12px; font-size: 12px; color: #1e293b; border-bottom: 1px solid #e2e8f0;">${escapeHtml(val)}</td>`;
         })
         .join('');
       return `<tr style="background: ${bg};">${cells}</tr>`;
@@ -55,7 +66,7 @@ export function printOrExportPdf(
     <!DOCTYPE html>
     <html>
       <head>
-        <title>${reportTitle} - Med360 Export</title>
+        <title>${safeTitle} - Med360 Export</title>
         <meta charset="utf-8" />
         <style>
           @page {
@@ -153,8 +164,8 @@ export function printOrExportPdf(
         </div>
 
         <div class="title-section">
-          <h1>${reportTitle}</h1>
-          ${subtitle ? `<p>${subtitle}</p>` : ''}
+          <h1>${safeTitle}</h1>
+          ${safeSubtitle ? `<p>${safeSubtitle}</p>` : ''}
         </div>
 
         <table>
