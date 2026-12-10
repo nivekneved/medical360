@@ -4,7 +4,7 @@
   padding-bottom: 5rem;
 }
 
-/* 5 Easy Steps Wave Section */
+/* 6 Easy Steps Wave Section */
 .hiw-five-steps {
   padding: 3.25rem 0 3.75rem;
   background: var(--color-surface);
@@ -25,7 +25,7 @@
 
 .hiw-wave-wrap {
   position: relative;
-  max-width: 1040px;
+  max-width: 1140px;
   margin: 0 auto;
   padding: 0.75rem 0 1rem;
 }
@@ -44,8 +44,8 @@
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.75rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -124,16 +124,22 @@
   max-width: 150px;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .hiw-wave-svg {
     display: none;
   }
   .hiw-wave-grid {
-    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem 1.25rem;
   }
   .hiw-wave-node--bottom {
     margin-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .hiw-wave-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

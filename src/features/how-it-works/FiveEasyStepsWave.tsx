@@ -1,46 +1,54 @@
-import { MessageCircle, FileText, Stethoscope, CalendarCheck, UserCheck } from 'lucide-react';
+import { MessageCircle, FileText, Stethoscope, Plane, Building2, HeartHandshake } from 'lucide-react';
 import { useL10n } from '../../hooks/useL10n';
 
-const FIVE_STEPS = [
+const SIX_STEPS = [
   {
     num: '1',
     pos: 'top',
     icon: MessageCircle,
-    en: 'Chat with our\nMedical Advisor',
-    fr: 'Échangez avec notre\nConseiller Médical',
-    kr: 'Koz ar nou\nKonseye Medikal',
+    en: 'Share Your\nMedical Needs',
+    fr: 'Partagez Vos\nBesoins Médicaux',
+    kr: 'Partaz Ou\nBezwin Medikal',
   },
   {
     num: '2',
     pos: 'bottom',
     icon: FileText,
-    en: 'Share Medical\nHistory',
-    fr: 'Partagez Votre\nDossier Médical',
-    kr: 'Partaz Ou\nDosie Medikal',
+    en: 'Medical Review\n& Hospital',
+    fr: 'Examen Médical\n& Hôpital',
+    kr: 'Revir Medikal\n& Lopital',
   },
   {
     num: '3',
     pos: 'top',
     icon: Stethoscope,
-    en: 'Get Expert\nOpinion',
-    fr: 'Obtenez un\nAvis d\'Expert',
-    kr: 'Gagn Lavi\nDokter Eksper',
+    en: 'Treatment Plan\n& Teleconsult',
+    fr: 'Plan de Soins\n& Téléconsult',
+    kr: 'Plan Tretman\n& Telekonsilt',
   },
   {
     num: '4',
     pos: 'bottom',
-    icon: CalendarCheck,
-    en: 'Schedule\nAppointment',
-    fr: 'Planifiez Votre\nRendez-vous',
-    kr: 'Fix Ou\nRandevou',
+    icon: Plane,
+    en: 'Travel & Visa\nCoordination',
+    fr: 'Voyage, Visas\n& Logistique',
+    kr: 'Vwayaz, Viza\n& Lozistik',
   },
   {
     num: '5',
     pos: 'top',
-    icon: UserCheck,
-    en: 'Consult\nDoctor',
-    fr: 'Consultez le\nSpécialiste',
-    kr: 'Konsilte\nDokter',
+    icon: Building2,
+    en: 'Treatment\nAbroad',
+    fr: 'Soins à\nl\'Étranger',
+    kr: 'Tretman\na Letranze',
+  },
+  {
+    num: '6',
+    pos: 'bottom',
+    icon: HeartHandshake,
+    en: 'Return Home\n& Follow-Up',
+    fr: 'Retour &\nSuivi Médical',
+    kr: 'Retour Lakaz\n& Swivi',
   },
 ] as const;
 
@@ -48,26 +56,26 @@ export function FiveEasyStepsWave() {
   const { isFr, isKr } = useL10n();
 
   return (
-    <section className="hiw-five-steps" aria-labelledby="five-steps-heading">
+    <section className="hiw-five-steps" aria-labelledby="six-steps-heading">
       <div className="container">
-        <h1 id="five-steps-heading" className="hiw-five-steps__heading">
+        <h1 id="six-steps-heading" className="hiw-five-steps__heading">
           {isFr
-            ? 'Accessible en 5 Étapes Simples'
+            ? 'Accessible en 6 Étapes Simples'
             : isKr
-            ? 'Disfonib pou Ou dan 5 Letap Fasil'
-            : 'Available to you in 5 Easy Steps'}
+            ? 'Disponib pou Ou dan 6 Letap Fasil'
+            : 'Available to you in 6 Easy Steps'}
         </h1>
 
         <div className="hiw-wave-wrap">
-          {/* Connecting dashed S-curve wave (desktop) */}
+          {/* Connecting dashed S-curve wave (desktop, 6 nodes) */}
           <svg
             className="hiw-wave-svg"
-            viewBox="0 0 1000 220"
+            viewBox="0 0 1200 220"
             preserveAspectRatio="none"
             aria-hidden="true"
           >
             <path
-              d="M 100 68 C 190 68, 210 165, 300 165 C 390 165, 410 68, 500 68 C 590 68, 610 165, 700 165 C 790 165, 810 68, 900 68"
+              d="M 100 68 C 190 68, 210 165, 300 165 C 390 165, 410 68, 500 68 C 590 68, 610 165, 700 165 C 790 165, 810 68, 900 68 C 990 68, 1010 165, 1100 165"
               fill="none"
               stroke="#7dd3fc"
               strokeWidth="2.5"
@@ -76,7 +84,7 @@ export function FiveEasyStepsWave() {
           </svg>
 
           <ol className="hiw-wave-grid">
-            {FIVE_STEPS.map((step) => {
+            {SIX_STEPS.map((step) => {
               const Icon = step.icon;
               const label = isFr ? step.fr : isKr ? step.kr : step.en;
               return (
