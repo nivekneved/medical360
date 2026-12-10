@@ -50,9 +50,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Dedicated Patient Navigator · Medical Record Review',
     tagline_fr: 'Patient Navigator Dédié · Examen des Dossiers Médicaux',
     tagline_kr: 'Kordonater Pasian Dedie · Lekzamin Rapor Medikal',
-    desc: 'Contact our team and share your medical reports, diagnosis, test results and current treatment information. A dedicated Patient Navigator will discuss your needs and, when required, arrange a video conference with you and your family to better understand your situation, answer your questions and guide you through the next steps.',
-    desc_fr: 'Contactez notre équipe et partagez vos rapports médicaux, diagnostics, résultats d\'examens et traitements actuels. Un Patient Navigator dédié étudiera vos besoins et organisera si nécessaire une visioconférence avec vous et votre famille pour répondre à vos questions et vous guider.',
-    desc_kr: 'Kontak nou lekip ek partaz ou bann rapor medikal, diagnostik ek rezilta tes. Enn Patient Navigator dedie pou diskit ou bezwin ek aranz enn videokonferans ar ou ek ou fami pou reponn ou kestion.',
+    desc: 'Share your medical reports, diagnosis and test results with our team. A dedicated Patient Navigator listens to your needs, answers your questions and arranges a family video call whenever required.',
+    desc_fr: 'Partagez vos rapports médicaux, diagnostics et résultats d\'examens avec notre équipe. Un Patient Navigator dédié écoute vos besoins, répond à vos questions et organise une visioconférence familiale si besoin.',
+    desc_kr: 'Partaz ou bann rapor medikal, diagnostik ek rezilta tes ar nou lekip. Enn Patient Navigator dedie ekout ou bezwin, reponn ou kestion ek aranz enn videokonferans ar ou fami kan bizin.',
     highlights: [
       { en: 'Dedicated Patient Navigator listening to your medical situation', fr: 'Un Patient Navigator dédié à l\'écoute de votre situation médicale', kr: 'Enn Patient Navigator dedie pou ekout ou sitiasion' },
       { en: 'Thorough review of reports, diagnostics & current treatment', fr: 'Examen approfondi des bilans, diagnostics et traitements en cours', kr: 'Revir konple ou bann dosie ek lanaliz' },
@@ -71,9 +71,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Specialist Identification · Secure Medical Review',
     tagline_fr: 'Identification des Spécialistes · Transmission Sécurisée',
     tagline_kr: 'Swazir Spesialis · Transmisyon Dosie an Sekirite',
-    desc: 'Based on your medical condition, treatment requirements and preferences, we help identify appropriate hospitals and specialists within our international healthcare network and securely submit your medical records for specialist review.',
-    desc_fr: 'En fonction de votre état de santé, de vos besoins thérapeutiques et de vos préférences, nous vous aidons à identifier les hôpitaux et spécialistes appropriés au sein de notre réseau international et transmettons votre dossier médical en toute sécurité.',
-    desc_kr: 'Dapre ou eta lasante ek ou preferans, nou idantifie bann meyer lopital ek spesialis dan nou rezo internasional ek nou avoy ou dosie an sekirite pou lavi lekip medikal.',
+    desc: 'Based on your condition and preferences, we match you with accredited hospitals and leading specialists in our international network and securely transmit your medical records for specialist review.',
+    desc_fr: 'Selon votre état de santé et vos préférences, nous identifions les hôpitaux accrédités et spécialistes adaptés au sein de notre réseau international et transmettons votre dossier en toute sécurité.',
+    desc_kr: 'Dapre ou eta lasante ek ou preferans, nou swazir bann meyer lopital akredite ek spesialis dan nou rezo internasional ek nou avoy ou dosie an sekirite pou revir medikal.',
     highlights: [
       { en: 'Custom selection tailored to clinical condition & preferences', fr: 'Sélection personnalisée selon la pathologie et vos préférences', kr: 'Swazir lopital adapte a ou kondision ek preferans' },
       { en: 'Direct access to 14 premier accredited hospital networks', fr: 'Accès direct aux 14 plus grands réseaux hospitaliers accrédités', kr: 'Akse direk ar 14 gran lopital akredite' },
@@ -92,9 +92,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Specialist Medical Opinion · Video Teleconsultation',
     tagline_fr: 'Avis Spécialiste · Téléconsultation Vidéo Directe',
     tagline_kr: 'Lavi Dokter Spesialis · Telekonsiltasion Video Direk',
-    desc: 'Once your case has been reviewed, you receive the available specialist medical opinion, proposed treatment plan and estimated hospital costs, helping you and your family make an informed decision. When appropriate, Med360 can also coordinate a video teleconsultation directly with the treating specialist abroad, giving you the opportunity to discuss your diagnosis, proposed treatment, expected duration of care and other medical questions before travelling.',
-    desc_fr: 'Une fois votre dossier examiné, vous recevez l\'avis médical spécialiste, le plan de soins proposé et l\'estimation des coûts hospitaliers. Si nécessaire, Med360 organise une téléconsultation vidéo directe avec le spécialiste à l\'étranger pour poser vos questions avant de voyager.',
-    desc_kr: 'Apre revir ou dosie, ou gagn lavi medikal spesialis, plan tretman ek estimasion pri pou fer enn bon swa. Med360 kapav osi aranz enn telekonsiltasion video direk ar dokter avan ou voyaze.',
+    desc: 'Receive the specialist medical opinion, proposed treatment plan and itemised cost estimate. When needed, we also arrange a direct video teleconsultation with the treating specialist before you travel.',
+    desc_fr: 'Recevez l\'avis médical spécialiste, le plan de traitement proposé et l\'estimation détaillée des coûts. Si nécessaire, nous organisons une téléconsultation vidéo directe avec le spécialiste avant votre départ.',
+    desc_kr: 'Gagn lavi medikal spesialis, plan tretman ek estimasion pri kler. Kan bizin, nou aranz osi enn telekonsiltasion video direk ar dokter spesialis a letranze avan ou voyaze.',
     highlights: [
       { en: 'Specialist medical opinion and clear proposed treatment protocol', fr: 'Avis médical spécialisé et protocole thérapeutique clair', kr: 'Lavi dokter spesialis ek plan tretman bien detaye' },
       { en: 'Transparent, estimated hospital cost breakdowns', fr: 'Estimations transparentes des coûts hospitaliers', kr: 'Estimasion pri lopital kler san fre kasiet' },
@@ -113,9 +113,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Travel & Visas · Ground & Air Ambulance Options',
     tagline_fr: 'Voyage & Visas · Ambulances Terrestres & Avions Médicalisés',
     tagline_kr: 'Vwayaz & Viza · Lanbilans & Avion Medikalize',
-    desc: 'Once you decide to proceed, Med360 helps coordinate the practical arrangements surrounding your treatment, including hospital appointments and admission, medical visa assistance, flights, accommodation, airport transfers and local transportation. For patients requiring specialised medical transportation, we can also facilitate ground ambulance services, airport medical transfers and private air-ambulance/medical-jet arrangements, according to the patient\'s medical condition and subject to medical clearance and availability.',
-    desc_fr: 'Dès que vous décidez de procéder, Med360 coordonne tous les détails pratiques : rendez-vous et admission, visa médical, vols, hébergement, transferts aéroport et transports locaux. Pour les cas exigeant un transport médicalisé, nous facilitons ambulances terrestres et évacuations par avion sanitaire.',
-    desc_kr: 'Kan ou deside avanse, Med360 okip tou bann laranzman : randevou lopital, viza medikal, biye avion, lotel, transpor aeriopor. Pou bann pasian malad grav, nou kapav aranz lanbilans ek avion medikalize.',
+    desc: 'We coordinate hospital admissions, medical visas, flights, verified stays and airport transfers. For critical cases, we also facilitate ground ambulances and private air-ambulance transfers.',
+    desc_fr: 'Nous coordonnons admissions hospitalières, visas médicaux, vols, hébergements vérifiés et transferts aéroport. Pour les cas critiques, nous facilitons ambulances terrestres et avions médicalisés.',
+    desc_kr: 'Nou kordonn ladmision lopital, viza medikal, biye avion, lozman verifie ek transpor lareopor. Pou bann ka grav, nou kapav osi aranz lanbilans ek avion medikalize.',
     highlights: [
       { en: 'Hospital admission, appointment scheduling & medical visa support', fr: 'Prise de rendez-vous, admission et assistance visa médical', kr: 'Randevou lopital, ladmision ek lasistans viza medikal' },
       { en: 'Flight bookings, partner accommodations & local transportation', fr: 'Réservation des vols, hébergements vérifiés et transports locaux', kr: 'Biye avion, rezervasion lotel ek transpor lokal' },
@@ -134,9 +134,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Airport Arrival · Hospital Admission · Bedside Support',
     tagline_fr: 'Accueil Aéroport · Admission · Accompagnement au Chevet',
     tagline_kr: 'Lariwe Lareopor · Ladmision · Kordonater o Sive',
-    desc: 'Upon arrival, our team and local partners help facilitate your journey from airport arrival and hospital admission through treatment and discharge. We remain available throughout your stay to support you and your accompanying family member and to facilitate communication with the hospital when required.',
-    desc_fr: 'Dès votre arrivée, notre équipe et nos partenaires locaux facilitent votre parcours, de l\'aéroport à l\'admission hospitalière, pendant les soins et jusqu\'à votre sortie. Nous restons disponibles pour vous et votre proche accompagnateur, facilitant chaque échange avec l\'hôpital.',
-    desc_kr: 'Depi ou aterir, nou lekip ek partner lokal akey ou, okip ladmision ziska lafin tretman ek sorti. Nou res pre ar ou ek ou fami pou fasilit kominikasion ar lopital.',
+    desc: 'Upon arrival, our team and local partners assist from airport pickup and hospital admission through treatment and discharge, supporting you and your accompanying family member throughout your stay.',
+    desc_fr: 'Dès votre arrivée, notre équipe et nos partenaires locaux vous accompagnent de l\'aéroport à l\'admission, durant vos soins jusqu\'à votre sortie, tout en soutenant votre proche accompagnateur.',
+    desc_kr: 'Depi ou aterir, nou lekip ek partner lokal akey ou dan lareopor, okip ladmision ziska lafin tretman ek sorti, ek nou soutenir ou ek ou fami pandan tou ou sezour.',
     highlights: [
       { en: 'Personal airport meet & greet and dedicated hospital transfers', fr: 'Accueil personnalisé à l\'aéroport et transferts dédiés', kr: 'Akoy personalize dan lareopor ek transpor ver lopital' },
       { en: 'Continuous bedside assistance for you and your companion', fr: 'Accompagnement continu au chevet pour vous et votre proche', kr: 'Lasistans o sive pou ou ek ou manb fami ki akonpagn ou' },
@@ -155,9 +155,9 @@ const CARE_PHASES: Step[] = [
     tagline: 'Medical Reports · Teleconsultation Follow-Ups · Continuity of Care',
     tagline_fr: 'Comptes Rendus · Téléconsultations · Continuité des Soins',
     tagline_kr: 'Rapor Medikal · Telekonsiltasion · Kontinwite Swen',
-    desc: 'Our support doesn\'t end when treatment is completed. We help coordinate medical reports, follow-up consultations, video teleconsultations and communication with your treating specialists abroad, supporting continuity of care after you return home.',
-    desc_fr: 'Notre soutien se poursuit après la fin du traitement. Nous vous aidons à coordonner vos comptes rendus médicaux, consultations de contrôle, téléconsultations vidéo et échanges avec vos spécialistes à l\'étranger pour assurer la continuité des soins à votre retour.',
-    desc_kr: 'Nou sipor pa arete apre tretman. Nou ed ou avek rapor medikal, vizit kontrol, telekonsiltasion video ek kominikasion ar ou dokter a letranze pou garanti bon swivi lakaz.',
+    desc: 'Our care continues once you return home. We coordinate discharge reports, follow-up visits and video teleconsultations with your overseas specialists to ensure smooth, long-term continuity of care.',
+    desc_fr: 'Notre soutien continue à votre retour. Nous coordonnons comptes rendus de sortie, consultations de suivi et téléconsultations vidéo avec vos spécialistes pour assurer la continuité des soins.',
+    desc_kr: 'Nou sipor kontinie kan ou retourn lakaz. Nou kordonn bann rapor de sorti, vizit kontrol ek telekonsiltasion video ar ou bann spesialis pou garanti enn bon kontinwite swen.',
     highlights: [
       { en: 'Compilation of full discharge summaries and medical records', fr: 'Centralisation de tous les comptes rendus de sortie et bilans', kr: 'Rasanble tou bann rapor medikal ek bilan de sorti' },
       { en: 'Post-discharge video teleconsultations with overseas specialists', fr: 'Téléconsultations vidéo de contrôle avec les spécialistes traitants', kr: 'Telekonsiltasion swivi avek ou bann spesialis a letranze' },
@@ -221,7 +221,7 @@ export function HowItWorksPage() {
     <main className="how-it-works-page" style={{ paddingTop: 'var(--navbar-height)' }}>
       <SEO pageKey="howItWorks" schema={faqSchema} />
 
-      {/* ── 5 Easy Steps Visual Wave Diagram ─────────────────────────────────── */}
+      {/* ── 6 Easy Steps Visual Wave Diagram ─────────────────────────────────── */}
       <FiveEasyStepsWave />
 
       {/* ── 6 Phases of Care ─────────────────────────────────────────────────── */}
@@ -239,10 +239,10 @@ export function HowItWorksPage() {
             </p>
           </div>
 
-          <div className="hiw-phases-list" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '2rem' }}>
+          <div className="hiw-phases-list" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '1.75rem' }}>
             {CARE_PHASES.map((phase) => {
               return (
-                <div key={phase.num} className="hiw-phase-card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+                <div key={phase.num} className="hiw-phase-card">
                   <div>
                     <div className="hiw-phase-card__header">
                       <div className="hiw-phase-card__num-wrap">
