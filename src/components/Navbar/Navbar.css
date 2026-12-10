@@ -428,7 +428,7 @@
 
 .navbar__mobile-lang {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 0.45rem;
   margin-bottom: 0.25rem;
 }

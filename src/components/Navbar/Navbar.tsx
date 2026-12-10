@@ -51,20 +51,19 @@ export function Navbar() {
   }, []);
 
   const isFr = i18n.language === 'fr';
-  const isKr = i18n.language === 'kr';
-  const currentLang = isFr ? 'fr' : isKr ? 'kr' : 'en';
+  const isKr = false; // Kreol Morisien temporarily hidden until copy review is complete
+  const currentLang = isFr ? 'fr' : 'en';
 
-  const handleLanguageChange = (langCode: 'en' | 'fr' | 'kr') => {
+  const handleLanguageChange = (langCode: 'en' | 'fr') => {
     i18n.changeLanguage(langCode);
     try {
       localStorage.setItem('med360_lang', langCode);
     } catch {}
   };
 
-  const LANGUAGES: Array<{ code: 'en' | 'fr' | 'kr'; short: string; full: string }> = [
+  const LANGUAGES: Array<{ code: 'en' | 'fr'; short: string; full: string }> = [
     { code: 'en', short: 'EN', full: 'English' },
     { code: 'fr', short: 'FR', full: 'Français' },
-    { code: 'kr', short: 'KR', full: 'Kreol' },
   ];
 
   const ABOUT_SUBLINKS = [
